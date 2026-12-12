@@ -424,6 +424,15 @@ footer details p{max-width:62em;margin:0 0 10px}
     if (CONFIG.sourceEntry && src) url += '&' + encodeURIComponent(CONFIG.sourceEntry) + '=' + encodeURIComponent(src);
     const f = document.createElement('iframe');
     f.src = url; f.title = 'Demo request form'; f.loading = 'lazy';
+    // The frame loads once on open and again after Submit (the thank-you page).
+    // On that second load, shrink the frame and bring the section back into view.
+    let loads = 0;
+    f.addEventListener('load', () => {
+      if (++loads < 2) return;
+      f.style.height = '480px';
+      const calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.getElementById('demo').scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    });
     document.getElementById('formBox').replaceChildren(f);
   }
 
