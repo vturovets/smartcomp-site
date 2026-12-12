@@ -205,10 +205,10 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
   <div class="wrap">
     <h2>From raw response times to a decision you can defend</h2>
     <div class="steps">
-      <div class="step"><h3>Bring your data</h3><p>CSV files, or a read-only import from Datadog. Every valid observation is used; nothing is downsampled or padded to make samples equal.</p></div>
+      <div class="step"><h3>Bring your data</h3><p>CSV files, or an import from Datadog for threshold checks (release comparisons use CSV exports). Every valid observation is used; nothing is downsampled or padded to make samples equal.</p></div>
       <div class="step"><h3>Check the evidence</h3><p>Missing values, duplicates, sample size, outliers and randomness. The Smart Metric Validator tells you when P90, P95 or P99 is the wrong metric for your data.</p></div>
-      <div class="step"><h3>Get a verdict</h3><p>Bootstrap confidence intervals against your practical significance threshold or SLA. A Decision Confidence Score from 0 to 100 with the reasons behind it, a recommendation such as Rollout, Monitor or Threshold Breached, and how many more observations you need when the evidence is short.</p></div>
-      <div class="step"><h3>Share it</h3><p>A plain-English stakeholder report with the verdict, the evidence and the caveats, in one click. The same engine runs from the command line and over an HTTP API (OpenAPI v1).</p></div>
+      <div class="step"><h3>Get a verdict</h3><p>Bootstrap confidence intervals against your practical significance threshold or SLA. A Decision Confidence Score from 0 to 100 with the reasons behind it, one of eight clear decisions, such as Rollout, Threshold Met, Continue Testing or Monitor, and how many more observations you need when the evidence is short.</p></div>
+      <div class="step"><h3>Share it</h3><p>A plain-English stakeholder report with the verdict, the evidence and the caveats, in one click. The same engine runs over an HTTP API (v1, OpenAPI 3.1), so your own tools can call it.</p></div>
     </div>
   </div>
 </section>
@@ -226,7 +226,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
     <div class="uses">
       <div class="use"><div class="who">Product and platform teams</div><h3>Release go/no-go decisions</h3><p>Teams with SLAs and frequent releases decide on evidence, with a report that explains the call to managers and auditors.</p></div>
       <div class="use"><div class="who">QA and performance-testing firms</div><h3>Reports for your clients</h3><p>Deliver a defensible go/no-go report with each engagement. You may charge your clients for reports you produce with SMART COMP.</p></div>
-      <div class="use"><div class="who">DevOps, testing and observability vendors</div><h3>Inside your own product</h3><p>Add a confidence-scored decision layer to your product through the API, without building the statistics yourself.</p></div>
+      <div class="use"><div class="who">DevOps, testing and observability vendors</div><h3>Inside your own product</h3><p>Add a confidence-scored decision layer to your product through the API, without building the statistics yourself. Your end customers use it through your product, not through the SMART COMP web UI.</p></div>
     </div>
     <p class="note" style="margin-top:14px">SMART COMP is not licensed for resale as a standalone product.</p>
   </div>
@@ -251,31 +251,31 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 <section class="band lic" id="licensing">
   <div class="wrap">
     <h2>One licence, one fixed fee, unlimited use</h2>
-    <p style="color:#dbe4ff;max-width:44em">The price and terms are the same for every licensee. There are no tiers, seat counts or usage meters. This is a summary; the licence agreement sets out the full terms.</p>
+    <p style="color:#dbe4ff;max-width:44em">The price and scope are the same for every licensee. There are no tiers, seat counts or usage meters. This summary is not an offer; the licence agreement prevails.</p>
     <div class="grid">
       <div class="price">
         <div class="amt">USD 1,300 <small>per month</small></div>
-        <p class="note" style="margin:8px 0 0">Per company, before tax. Ukrainian companies pay the equivalent in UAH.</p>
+        <p class="note" style="margin:8px 0 0">Per company, before tax. Ukrainian companies pay the hryvnia equivalent at the NBU rate; companies outside Ukraine pay in US dollars. Current release: 1.0.0, December 2026.</p>
         <ul>
           <li>Unlimited users, projects and end customers</li>
           <li>Unlimited API calls and copies</li>
           <li>Worldwide, non-exclusive</li>
-          <li>Container image or object code for your own infrastructure</li>
-          <li>Documentation, API docs (OpenAPI v1) and an acceptance test script</li>
+          <li>One container image for your own infrastructure: web UI and HTTP API, or API only</li>
+          <li>Documentation, API docs (OpenAPI 3.1), an acceptance test script and third-party notices</li>
         </ul>
         <a class="btn y" href="#demo">Book a 30-minute demo</a>
       </div>
       <div class="terms">
-        <div class="term"><h3>Verify before you pay</h3><p>Your team runs the acceptance test on your own infrastructure. The fee starts only after you sign the acceptance certificate.</p></div>
-        <div class="term"><h3>Leave on 30 days' notice</h3><p>A 12-month term that renews automatically, and you can end it at any time with 30 days' notice.</p></div>
+        <div class="term"><h3>Verify before you pay</h3><p>I deliver within 5 business days of signing, and your team runs the acceptance test on your own infrastructure. The licence and the fee start only when the acceptance certificate is signed or deemed signed.</p></div>
+        <div class="term"><h3>Leave on 30 days' notice</h3><p>A 12-month term that renews automatically, and you can end it at any time with 30 days' notice, without penalty.</p></div>
         <div class="term"><h3>Your data stays with you</h3><p>SMART COMP runs on your infrastructure. I have no access to your systems or your data.</p></div>
-        <div class="term"><h3>Licensed as is</h3><p>Your team installs, hosts and supports it. There is no support contract or custom development; updates are released at my discretion.</p></div>
+        <div class="term"><h3>Licensed as is</h3><p>Your team installs, hosts and supports it. There is no support, training or custom development. Updates are released at my discretion and are included in the fee.</p></div>
       </div>
     </div>
     <div class="trust">
-      <span><b>Registered copyright</b>, UANIPIO certificate No. 150832</span>
-      <span><b>EU trademark application</b> No. 019435172</span>
-      <span><b>No GPL or AGPL components</b>; third-party notices included</span>
+      <span><b>Copyright registered in Ukraine</b>, certificate No. 150832 of 11 September 2026</span>
+      <span><b>EU trade mark application</b> No. 019435172, filed 13 October 2026</span>
+      <span><b>No GPL or AGPL</b> in SMART COMP's code or the libraries it uses; full list in THIRD_PARTY_NOTICES</span>
       <span><b>Standard statistics</b>: bootstrap confidence intervals for percentiles</span>
     </div>
   </div>
@@ -312,11 +312,11 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 <section class="band faq" id="faq">
   <div class="wrap">
     <h2>Questions companies ask</h2>
-    <details><summary>Can we try it before we pay?</summary><p>Yes, on your own infrastructure. After signing, your team has 10 business days to verify the software with the acceptance test script. The fee starts only once you sign the acceptance certificate, and you can end the licence later on 30 days' notice.</p></details>
+    <details><summary>Can we try it before we pay?</summary><p>Yes, on your own infrastructure. After signing, your team has 10 business days to verify the software with the acceptance test script. The licence and the fee start only when the acceptance certificate is signed or deemed signed, and you can end the licence at any time on 30 days' notice, without penalty.</p></details>
     <details><summary>Is support or setup help included?</summary><p>No. SMART COMP is licensed as is, and your team installs, integrates, hosts and supports it. You get the documentation, the API documentation and the acceptance test script. It suits teams with their own engineers.</p></details>
-    <details><summary>Does our data leave our infrastructure?</summary><p>No. SMART COMP runs on your systems and I never have access to them. The Datadog import uses read-only credentials that stay with you.</p></details>
-    <details><summary>Can we sell what we produce with it?</summary><p>Yes. You can sell reports you produce with SMART COMP to your clients, and you can build it into your own products through the API, as long as your product has substantial functionality of its own. You can't resell SMART COMP as a standalone product.</p></details>
-    <details><summary>Who can take a licence?</summary><p>Companies in Ukraine and in other countries. Agreements for companies outside Ukraine adapt the payment, tax and signature terms; the scope and the price stay the same. Every licensee goes through sanctions and compliance checks before signing.</p></details>
+    <details><summary>Does our data leave our infrastructure?</summary><p>No. SMART COMP runs on your systems and I never have access to them or to your data. It has no telemetry, no licence checks and no outbound connections, except calls to Datadog with your own keys when you choose to import from it.</p></details>
+    <details><summary>Can we sell what we produce with it?</summary><p>Yes. You can sell reports you produce with SMART COMP to your clients, and you can build it into your own products through the API, as long as your product has substantial functionality of its own. You can't resell or offer SMART COMP, its API or its functions as a standalone product or service, and your end customers don't get the SMART COMP web UI.</p></details>
+    <details><summary>Who can take a licence?</summary><p>Companies in Ukraine and in other countries. Both agreements are bilingual and under Ukrainian law, with the same scope and price. Ukrainian companies sign the standard agreement, where the Ukrainian text prevails. Companies outside Ukraine sign the international version: payment in US dollars, the English text prevails, and disputes go to arbitration at the ICAC in Kyiv. Every licensee goes through sanctions and compliance checks before signing, and screens its own end customers against sanctions.</p></details>
     <details><summary>Who is the licensor?</summary><p>Volodymyr Turovets, the author and copyright holder, who licenses SMART COMP as a private individual.</p></details>
     <details><summary>Will you build features for us?</summary><p>No. There is no custom development. Updates are released at my discretion, and any product direction I share is not a commitment.</p></details>
     <details><summary>Is a verdict a guarantee?</summary><p>No. SMART COMP is decision support: it gives estimates with their uncertainty stated, and the reasons behind each verdict. Your team makes the call.</p></details>
