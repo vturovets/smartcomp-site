@@ -13,10 +13,14 @@
 <meta property="og:description" content="Decision support for P90/P95/P99 release decisions. Licensed to companies, runs on your infrastructure.">
 <meta property="og:url" content="https://smart-comp.app/">
 <meta property="og:image" content="https://smart-comp.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SMART COMP logo with the line: Know whether the change is real, and what to do next.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/logo.png" as="image">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0b1020);--ink:light-dark(#0f172a,#e5e9f2);--mute:light-dark(#475569,#a3adc2);--line:light-dark(#e2e8f0,#26304a);--soft:light-dark(#f1f5fb,#121a30);--blue:#1e3a8a;--deep:#14215c;--btn:#facc15;--btnink:#1c1a05;--amber:#b45309;--green:#15803d;--red:#b91c1c}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -35,16 +39,16 @@ p{margin:0 0 1em}a{color:inherit}img{max-width:100%}
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:1px solid #ffffff1f}
+header{position:sticky;top:0;z-index:5;background:#fff;color:#0f172a;border-bottom:1px solid #e2e8f0}
 header .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
-.mark{font-weight:800;font-size:19px;text-decoration:none;letter-spacing:.02em;margin-right:auto;white-space:nowrap}
-.mark sup{font-size:10px;font-weight:600}
-header nav{display:flex;gap:22px;font-size:15px}header nav a{text-decoration:none;opacity:.85}header nav a:hover{opacity:1}
+.mark{display:block;margin-right:auto;text-decoration:none}.mark img{display:block;height:36px;width:auto}
+@media(max-width:760px){.mark img{height:30px}}@media(max-width:380px){.mark img{height:26px}}
+header nav{display:flex;gap:22px;font-size:15px}header nav a{text-decoration:none;color:#475569}header nav a:hover{color:#1e3a8a}
 header .btn{min-height:42px;padding:0 16px;font-size:15px}
 @media(max-width:760px){header nav{display:none}}
 </style>
 <header><div class="wrap">
-  <a class="mark" href="#top">SMART COMP<sup>™</sup></a>
+  <a class="mark" href="#top"><img src="/logo.png" alt="SMART COMP" width="962" height="168"></a>
   <nav aria-label="Sections"><a href="#how">How it works</a><a href="#licensing">Licensing</a><a href="#faq">FAQ</a></nav>
   <a class="btn y" href="#demo">Book a demo</a>
 </div></header>
@@ -61,7 +65,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 /* Product decision panel, rebuilt from the real UI */
 .panel{background:#fff;color:#0f172a;border-radius:14px;box-shadow:0 24px 60px #0007;overflow:hidden;font-size:15px}
-.panel .bar{display:flex;justify-content:space-between;padding:10px 16px;border-bottom:1px solid #e2e8f0;font-size:13px;color:#64748b}
+.panel .bar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid #e2e8f0;font-size:13px;color:#64748b}
 .panel .bar b{color:#0f172a;font-size:14px}.mode{background:#dbeafe;color:#1e40af;border-radius:6px;padding:1px 8px}
 .panel .in{padding:16px;display:grid;gap:14px}
 .ttl{font-size:12px;font-weight:700;color:#475569;letter-spacing:.03em}
@@ -93,7 +97,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
     </div>
     <figure style="margin:0">
       <div class="panel" role="img" aria-label="SMART COMP decision panel: verdict Monitor. P95 went from 1,510 ms to 1,435 ms, minus 5 percent. Decision Confidence Score 2 out of 100, unreliable. More observations recommended.">
-        <div class="bar"><b>Smart Comp</b><span>Mode: <span class="mode">Comparison Mode</span></span></div>
+        <div class="bar"><img src="/logo.png" alt="" width="962" height="168" style="height:20px;width:auto;display:block"><span>Mode: <span class="mode">Comparison Mode</span></span></div>
         <div class="in">
           <div class="ttl">DECISION PANEL</div>
           <div class="verdict">
@@ -367,14 +371,14 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 footer{background:var(--deep);color:#c7d2fe;font-size:15px}
 footer .wrap{display:grid;gap:14px}
 footer .top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
-footer .mark{color:#fff;margin-right:auto}
+footer .mark{margin-right:auto;background:#fff;border-radius:8px;padding:8px 12px}footer .mark img{height:28px}
 footer details summary{cursor:pointer;color:#fff;font-weight:600;min-height:44px;display:flex;align-items:center}
 footer details p{max-width:62em;margin:0 0 10px}
 </style>
 <footer class="band" style="padding-block:40px">
   <div class="wrap">
     <div class="top">
-      <span class="mark">SMART COMP<sup>™</sup></span>
+      <span class="mark"><img src="/logo.png" alt="SMART COMP" width="962" height="168" loading="lazy"></span>
       <a href="#how">How it works</a><a href="#licensing">Licensing</a><a href="#faq">FAQ</a><a href="#demo">Book a demo</a>
     </div>
     <p style="margin:0">SMART COMP is a decision-support tool. Its verdicts are estimates that help your team decide; they are not guarantees.</p>
