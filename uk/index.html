@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMART COMP™ — підтримка рішень щодо релізів за P90/P95/P99</title>
+<meta name="claude:search" content="Ukrainian-language landing page for SMART COMP, a licensed decision-support tool that tells software teams whether a change in P90, P95 or P99 response time is real. It shows a sample decision panel, a demo video, how the tool works, licensing terms with the price, an FAQ and a demo request form. Product website, B2B software landing page.">
+<meta name="description" content="SMART COMP показує, чи справжня зміна P90, P95 або P99 між релізами, наскільки можна довіряти результату і що робити далі. Ліцензія для компаній, працює на вашій інфраструктурі. Фіксована плата, використання без обмежень.">
+<!-- Replace https://www.example.com with your domain before going live (see README)s -->
+<link rel="canonical" href="https://smart-comp.app/uk/">
+<link rel="alternate" hreflang="en" href="https://smart-comp.app/">
+<link rel="alternate" hreflang="uk" href="https://smart-comp.app/uk/">
+<link rel="alternate" hreflang="x-default" href="https://smart-comp.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="SMART COMP™ — чи справжня зміна продуктивності">
+<meta property="og:description" content="Підтримка рішень щодо релізів за P90/P95/P99. Ліцензія для компаній, працює на вашій інфраструктурі.">
+<meta property="og:url" content="https://smart-comp.app/uk/">
+<meta property="og:image" content="https://smart-comp.app/og-image-uk.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Логотип SMART COMP і гасло: Чи справжня зміна продуктивності — і що робити далі.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/logo.png" as="image">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1020);--ink:light-dark(#0f172a,#e5e9f2);--mute:light-dark(#475569,#a3adc2);--line:light-dark(#e2e8f0,#26304a);--soft:light-dark(#f1f5fb,#121a30);--blue:#1e3a8a;--deep:#14215c;--btn:#facc15;--btnink:#1c1a05;--amber:#b45309;--green:#15803d;--red:#b91c1c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:20px}
+p{margin:0 0 1em}a{color:inherit}img{max-width:100%}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;cursor:pointer}
+.btn.y{background:var(--btn);color:var(--btnink)}.btn.y:hover{background:#fde047}.btn.o{border-color:currentColor;background:transparent;color:inherit}
+:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}.note{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;color:#0f172a;border-bottom:1px solid #e2e8f0}
+header .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.mark{display:block;margin-right:auto;text-decoration:none}.mark img{display:block;height:36px;width:auto}
+@media(max-width:760px){.mark img{height:30px}}@media(max-width:380px){.mark img{height:26px}}
+header nav{display:flex;gap:22px;font-size:15px}header nav a{text-decoration:none;color:#475569}header nav a:hover{color:#1e3a8a}
+header .btn{min-height:42px;padding:0 16px;font-size:15px}
+.lang{display:inline-flex;align-items:center;min-height:42px;padding:0 12px;border:1px solid #cbd5e1;border-radius:10px;font-size:14px;font-weight:700;color:#1e3a8a;text-decoration:none}.lang:hover{border-color:#1e3a8a}
+@media(max-width:440px){header .wrap{gap:10px}.mark img{height:24px}header .btn{padding:0 12px;font-size:14px}.lang{padding:0 9px}}
+@media(max-width:760px){header nav{display:none}}
+</style>
+<header><div class="wrap">
+  <a class="mark" href="#top"><img src="/logo.png" alt="SMART COMP" width="962" height="168"></a>
+  <nav aria-label="Розділи"><a href="#how">Як це працює</a><a href="#licensing">Ліцензування</a><a href="#faq">Питання</a></nav>
+  <a class="lang" href="/" hreflang="en" lang="en" title="English version">EN</a>
+  <a class="btn y" href="#demo">Замовити демо</a>
+</div></header>
+
+<style>
+.hero{background:linear-gradient(160deg,var(--deep),var(--blue));color:#fff;padding-top:clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.05;margin-bottom:.45em}
+@media(max-width:380px){.hero h1{font-size:30px}}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);color:#dbe4ff;max-width:36em}
+.kick{color:#fde68a;font-weight:600;margin-bottom:14px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:#c7d2fe;padding:0;margin:0;list-style:none}
+.facts li::before{content:"✓ ";color:var(--btn);font-weight:700}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+/* Product decision panel, rebuilt from the real UI */
+.panel{background:#fff;color:#0f172a;border-radius:14px;box-shadow:0 24px 60px #0007;overflow:hidden;font-size:15px}
+.panel .bar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid #e2e8f0;font-size:13px;color:#64748b}
+.panel .bar b{color:#0f172a;font-size:14px}.mode{background:#dbeafe;color:#1e40af;border-radius:6px;padding:1px 8px}
+.panel .in{padding:16px;display:grid;gap:14px}
+.ttl{font-size:12px;font-weight:700;color:#475569;letter-spacing:.03em}
+.verdict{border:2px solid #f59e0b;background:#fffbeb;border-radius:12px;padding:14px 16px}
+.verdict h3{display:flex;align-items:center;gap:10px;font-size:26px;color:#92400e;margin:0 0 6px}
+.verdict p{margin:0;color:#92400e;font-size:15px;line-height:1.5}
+.sure{display:flex;align-items:center;gap:16px}
+.ring{--p:2;width:76px;height:76px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(#dc2626 calc(var(--p)*1%),#e2e8f0 0)}
+.ring span{width:60px;height:60px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:800;font-size:22px}
+.sure p{margin:0;font-size:14px;color:#334155}.sure b.r{color:#dc2626}
+.more{border:1px solid #fcd34d;background:#fffbeb;border-radius:10px;padding:10px 14px;font-size:14px;color:#92400e}
+.more b{display:block;margin-bottom:2px}
+.export{background:var(--btn);color:var(--btnink);border-radius:8px;text-align:center;font-weight:700;padding:10px}
+.cap{font-size:13px;color:#c7d2fe;margin:10px 2px 0}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kick">Підтримка рішень щодо релізів за P90, P95 і P99</p>
+      <h1>Чи справжня зміна продуктивності&nbsp;— і&nbsp;що робити далі.</h1>
+      <p class="lead">SMART COMP порівнює процентиль між двома релізами або перевіряє його щодо вашого SLA. Перш ніж дати вердикт, він перевіряє дані, а потім показує, наскільки можна довіряти результату і що робити далі.</p>
+      <div class="ctas">
+        <a class="btn y" href="#demo">Замовити 30-хвилинне демо</a>
+        <a class="btn o" href="#video">Дивитися 2-хвилинне демо</a>
+      </div>
+      <ul class="facts">
+        <li>Ліцензія для компаній</li><li>Працює на вашій інфраструктурі</li><li>Еквівалент 1 300 USD на місяць, без обмежень</li>
+      </ul>
+    </div>
+    <figure style="margin:0">
+      <div class="panel" role="img" aria-label="Панель рішень SMART COMP: вердикт Monitor. P95 змінився з 1 510 мс до 1 435 мс, мінус 5 відсотків. Decision Confidence Score 2 зі 100, ненадійно. Рекомендовано зібрати більше спостережень.">
+        <div class="bar"><img src="/logo.png" alt="" width="962" height="168" style="height:20px;width:auto;display:block"><span>Mode: <span class="mode">Comparison Mode</span></span></div>
+        <div class="in">
+          <div class="ttl">DECISION PANEL</div>
+          <div class="verdict">
+            <h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Monitor</h3>
+            <p>Comparing Baseline (v1.4) (P95: 1,510 ms) against Candidate (v1.5) (P95: 1,435 ms), the absolute difference is −75 ms (−5.0%).</p>
+          </div>
+          <div class="ttl">HOW SURE ARE WE?</div>
+          <div class="sure"><div class="ring"><span>2</span></div><p>Decision Confidence Score: 2/100<br><b class="r">Unreliable</b></p></div>
+          <div class="more"><b>More Observations Recommended</b>The confidence interval for the difference is too wide relative to the practical significance threshold.</div>
+          <div class="export">Export Stakeholder Report</div>
+        </div>
+      </div>
+      <figcaption class="cap">Панель рішень у тому вигляді, як її показує SMART COMP (інтерфейс англійською), на синтетичних даних.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.problem .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.checks{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:12px}
+.checks li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:var(--soft);border-radius:10px;padding:12px 14px}
+.checks .i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff}
+.i.w{background:var(--amber)}.i.x{background:var(--red)}.i.m{background:#d97706}
+.punch{font-weight:700;font-size:19px}
+.video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0b1430;color:#fff;box-shadow:0 18px 44px #0f172a33}
+.video button{all:unset;position:absolute;inset:0;cursor:pointer;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 45%,#1e3a8a,#0b1430 70%)}
+.video button:focus-visible{outline:3px solid #60a5fa;outline-offset:-3px}
+.play{width:78px;height:78px;border-radius:50%;background:var(--btn);display:grid;place-items:center;margin:0 auto 14px;box-shadow:0 8px 24px #0006}
+.video button>span,.vt,.vs{display:block}.video button>span{padding:16px}
+.vt{font-size:clamp(22px,3vw,32px);font-weight:800;line-height:1.1}.vs{color:#c7d2fe;font-size:15px;margin-top:6px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:900px){.problem .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band problem">
+  <div class="wrap">
+    <div>
+      <h2>P95 на 5% швидший — ще не перемога</h2>
+      <p>Рішення про реліз часто спираються на один процентиль. У прикладі вище P95 релізу-кандидата на 75 мс швидший, ніж у базового, за вимірюваннями на 1 000 запитах для кожного. Більшість команд назвали б це покращенням і випустили реліз.</p>
+      <p>SMART COMP спершу дивиться на дані:</p>
+      <ul class="checks">
+        <li><span class="i w">!</span><span><b>88 викидів зсувають цей P95 на 45,7%.</b> На цих даних сама метрика нестійка.</span></li>
+        <li><span class="i x">?</span><span><b>95% довірчий інтервал різниці надто широкий</b>, щоб сказати, чи перевищує зміна 5-відсотковий поріг команди.</span></li>
+        <li><span class="i m">→</span><span><b>Decision Confidence Score 2/100, вердикт Monitor.</b> Наступний крок: зібрати більше спостережень.</span></li>
+      </ul>
+      <p class="punch">Випустити реліз на підставі цього числа — це вгадування. Заблокувати його — теж.</p>
+    </div>
+    <div id="video">
+      <div class="video" id="player">
+        <button type="button" id="playBtn" aria-label="Відтворити 2-хвилинне демо-відео SMART COMP (англійською)">
+          <span>
+            <span class="play"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#1c1a05"/></svg></span>
+            <span class="vt">P95 −5%. Випускати?</span>
+            <span class="vs" id="videoSub">2-хвилинне демо англійською: порівняння релізів, перевірка SLA, звіт для зацікавлених сторін, CLI та API</span>
+          </span>
+        </button>
+      </div>
+      <p class="note" style="margin-top:10px">Відео англійською. Воно завантажується з YouTube лише після натискання кнопки відтворення.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{background:var(--soft)}
+.vs2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.case{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tag{display:inline-block;font-weight:800;font-size:20px;padding:4px 14px;border-radius:999px;margin-bottom:14px}
+.tag.mon{background:#fef3c7;color:#92400e}.tag.ok{background:#dcfce7;color:#166534}
+.case dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0 0 16px}
+.case dt{color:var(--mute)}.case dd{margin:0;font-weight:600}
+@media(max-width:420px){.case dl{grid-template-columns:minmax(0,1fr);gap:0}.case dd{margin-bottom:8px}}
+.meter{height:12px;border-radius:6px;background:var(--line);overflow:hidden;margin:6px 0 4px}
+.meter i{display:block;height:100%;border-radius:6px}
+.case .next{margin:14px 0 0;font-weight:700}
+@media(max-width:760px){.vs2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band two">
+  <div class="wrap">
+    <h2>Різні дані — різний вердикт</h2>
+    <p style="max-width:44em">Той самий інструмент на двох релізах. Одна зміна схожа на перемогу, але ще не доведена. Інша достатньо велика й чиста, щоб діяти.</p>
+    <div class="vs2">
+      <article class="case">
+        <span class="tag mon">Monitor</span>
+        <dl><dt>P95</dt><dd>1 510 → 1 435 мс (−5,0%)</dd><dt>Дані</dt><dd>1 000 запитів на реліз, 88 викидів</dd><dt>Поріг</dt><dd>5% практичної значущості</dd></dl>
+        <div>Decision Confidence Score: <b>2/100</b>, ненадійно</div>
+        <div class="meter"><i style="width:2%;background:var(--red)"></i></div>
+        <p class="next">Зберіть більше спостережень, перш ніж вирішувати.</p>
+      </article>
+      <article class="case">
+        <span class="tag ok">Decision Ready</span>
+        <dl><dt>P95</dt><dd>586 → 491 мс (−16,2%)</dd><dt>Дані</dt><dd>Кілька тисяч запитів на реліз, без аномалій</dd><dt>95% ДІ різниці</dt><dd>від −105 до −84 мс</dd></dl>
+        <div>Decision Confidence Score: <b>95/100</b>, висока довіра</div>
+        <div class="meter"><i style="width:95%;background:var(--green)"></i></div>
+        <p class="next">Розгортайте реліз — і ви зможете пояснити чому.</p>
+      </article>
+    </div>
+    <p class="note" style="margin-top:14px">Обидва сценарії побудовано на синтетичних даних.</p>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px;counter-reset:s}
+.step{border-top:4px solid var(--blue);padding-top:16px}
+:root[data-theme=dark] .step{border-top-color:#60a5fa}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .step{border-top-color:#60a5fa}}
+.step p{font-size:16px;color:var(--mute);margin:0}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>Від сирих значень часу відповіді до рішення, яке можна обґрунтувати</h2>
+    <div class="steps">
+      <div class="step"><h3>Завантажте дані</h3><p>CSV-файли або імпорт із Datadog для перевірки порогів (для порівняння релізів — експорт у CSV). Використовуються всі валідні спостереження; нічого не проріджується і не доповнюється, щоб вирівняти вибірки.</p></div>
+      <div class="step"><h3>Перевірте дані</h3><p>Пропущені значення, дублікати, розмір вибірки, викиди та випадковість. Smart Metric Validator підкаже, коли P90, P95 чи P99 — не та метрика для ваших даних.</p></div>
+      <div class="step"><h3>Отримайте вердикт</h3><p>Бутстреп-довірчі інтервали відносно вашого порогу практичної значущості або SLA. Decision Confidence Score від 0 до 100 з причинами оцінки, одне з восьми чітких рішень, як-от Rollout, Threshold Met, Continue Testing чи Monitor, і скільки ще спостережень потрібно, коли даних замало.</p></div>
+      <div class="step"><h3>Поділіться результатом</h3><p>Звіт для зацікавлених сторін простою англійською мовою — вердикт, дані й застереження — в один клік. Той самий рушій працює через HTTP API (v1, OpenAPI 3.1), тож його можуть викликати ваші власні інструменти.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.use{background:var(--soft);border-radius:14px;padding:22px}
+.use .who{font-size:14px;color:var(--mute);margin-bottom:6px}
+.use p{margin:0;font-size:16px}
+@media(max-width:900px){.uses{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Три способи, як його використовують компанії</h2>
+    <div class="uses">
+      <div class="use"><div class="who">Продуктові та платформні команди</div><h3>Рішення go/no-go щодо релізів</h3><p>Команди з SLA і частими релізами ухвалюють рішення на підставі даних і мають звіт, що пояснює рішення керівникам та аудиторам.</p></div>
+      <div class="use"><div class="who">Компанії з QA і тестування продуктивності</div><h3>Звіти для ваших клієнтів</h3><p>Додавайте до кожного проєкту обґрунтований звіт go/no-go. Ви можете брати з клієнтів плату за звіти, підготовлені за допомогою SMART COMP.</p></div>
+      <div class="use"><div class="who">Вендори рішень для DevOps, тестування й observability</div><h3>У вашому власному продукті</h3><p>Додайте до свого продукту рівень рішень з оцінкою довіри через API, не розробляючи статистику самостійно. Ваші кінцеві клієнти користуються ним через ваш продукт, а не через вебінтерфейс SMART COMP.</p></div>
+    </div>
+    <p class="note" style="margin-top:14px">SMART COMP не ліцензується для перепродажу як окремий продукт.</p>
+  </div>
+</section>
+
+<style>
+.lic{background:linear-gradient(160deg,var(--deep),var(--blue));color:#fff}
+.lic .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);margin-top:28px;align-items:start}
+.price{background:#fff;color:#0f172a;border-radius:16px;padding:28px}
+.amt{font-size:clamp(40px,5vw,56px);font-weight:800;line-height:1;white-space:nowrap}.amt small{white-space:normal;display:block;font-size:18px;font-weight:600;color:#475569;margin-top:6px}
+.price ul{padding:0;list-style:none;margin:18px 0 22px;display:grid;gap:8px}
+.price li::before{content:"✓ ";color:var(--green);font-weight:800}
+.price .btn{width:100%}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.term{border-left:3px solid var(--btn);padding-left:14px}
+.term h3{font-size:18px;margin-bottom:4px}.term p{margin:0;font-size:16px;color:#dbe4ff}
+.trust{margin-top:36px;padding-top:24px;border-top:1px solid #ffffff2e;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15px;color:#c7d2fe}
+.trust b{color:#fff}
+@media(max-width:900px){.lic .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.terms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lic" id="licensing">
+  <div class="wrap">
+    <h2>Одна ліцензія, одна фіксована плата, використання без обмежень</h2>
+    <p style="color:#dbe4ff;max-width:44em">Ціна та обсяг прав однакові для всіх ліцензіатів. Жодних тарифних планів, лімітів на користувачів чи лічильників використання. Цей опис не є офертою; переважну силу має ліцензійний договір.</p>
+    <div class="grid">
+      <div class="price">
+        <div class="amt">1 300 USD <small>на місяць, еквівалент у гривнях</small></div>
+        <p class="note" style="margin:8px 0 0">За компанію, до оподаткування. Оплата в гривнях за курсом НБУ; ліцензіат як податковий агент утримує 18% ПДФО та 5% військового збору, ЄСВ не нараховується. Компанії поза Україною платять у доларах США. Поточний реліз: 1.0.0, грудень 2026 р.</p>
+        <ul>
+          <li>Без обмежень кількості користувачів, проєктів і кінцевих клієнтів</li>
+          <li>Без обмежень кількості викликів API та примірників</li>
+          <li>Невиключна ліцензія, територія — увесь світ</li>
+          <li>Один образ контейнера для вашої інфраструктури: вебінтерфейс і HTTP API або лише API</li>
+          <li>Документація, документація API (OpenAPI 3.1), сценарій приймальних випробувань і перелік стороннього ПЗ (THIRD_PARTY_NOTICES)</li>
+        </ul>
+        <a class="btn y" href="#demo">Замовити 30-хвилинне демо</a>
+      </div>
+      <div class="terms">
+        <div class="term"><h3>Перевірте, перш ніж платити</h3><p>Я передаю програму протягом 5 робочих днів після підписання, а ваша команда проводить приймальні випробування на власній інфраструктурі. Ліцензія діє, а роялті нараховується лише з дати, коли Акт підписано або він вважається підписаним.</p></div>
+        <div class="term"><h3>Вихід з повідомленням за 30 днів</h3><p>Строк — 12 місяців з автоматичним продовженням. Ви можете припинити договір у будь-який час, повідомивши за 30 днів, без штрафів.</p></div>
+        <div class="term"><h3>Ваші дані залишаються у вас</h3><p>SMART COMP працює на вашій інфраструктурі. Я не маю доступу ні до ваших систем, ні до ваших даних.</p></div>
+        <div class="term"><h3>Надається «як є»</h3><p>Встановлює, розміщує й підтримує програму ваша команда. Без підтримки, навчання чи доопрацювань. Оновлення виходять на мій розсуд і входять у вартість.</p></div>
+      </div>
+    </div>
+    <div class="trust">
+      <span><b>Авторське право зареєстроване в Україні</b>, свідоцтво № 150832 від 11 вересня 2026 р.</span>
+      <span><b>Заявка на торговельну марку ЄС</b> № 019435172, подана 13 жовтня 2026 р.</span>
+      <span><b>Без GPL чи AGPL</b> у коді SMART COMP і бібліотеках, які він використовує; повний перелік — у THIRD_PARTY_NOTICES</span>
+      <span><b>Стандартні статистичні методи</b>: бутстреп-довірчі інтервали для процентилів</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;max-width:980px}
+.mono{display:block;width:120px;height:120px;border-radius:50%;object-fit:cover;background:#0b0b0b}
+.cred{color:var(--mute);margin:-4px 0 14px;font-weight:600}
+@media(max-width:600px){.about .wrap{grid-template-columns:minmax(0,1fr)}.mono{width:96px;height:96px}}
+</style>
+<section class="band about">
+  <div class="wrap">
+    <img class="mono" src="/author.jpg?v=3" alt="Володимир Туровець" width="120" height="120" loading="lazy">
+    <div>
+      <h2>Хто за цим стоїть</h2>
+      <p class="cred">Володимир Туровець · CBAP · CPOA · PSPO II</p>
+      <p>Я бізнес-аналітик. Вимірювання якості та продуктивності не раз траплялося в моїй кар’єрі: спершу в телекомі, де я почав працювати 1996 року, а з 2016 року — в ІТ. У 2000 році національного стандарту затримки в телефонній мережі не існувало, тож я запропонував використовувати рекомендації ITU-T, які задають цю межу як 95-й процентиль. На нарадах щодо релізів досі ставлять те саме запитання, що стоїть за цим числом: чи справжня різниця?</p>
+      <p>SMART COMP виріс із мого вивчення статистики у вільний час. Він використовує добре задокументовані методи, а демонструється лише на синтетичних даних.</p>
+      <a class="btn o" style="color:var(--ink)" href="https://www.linkedin.com/in/volodymyr-turovets" rel="noopener">Зв’язатися в LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--soft)}.faq .wrap{max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:18px 32px 18px 0;list-style:none;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:24px;font-weight:400;color:var(--mute)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0 0 18px;color:var(--mute)}
+</style>
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <h2>Що запитують компанії</h2>
+    <details><summary>Чи можна перевірити програму до оплати?</summary><p>Так, на вашій власній інфраструктурі. Після підписання договору ваша команда має 10 робочих днів, щоб перевірити програму за сценарієм приймальних випробувань. Ліцензія діє, а роялті нараховується лише з дати, коли Акт підписано або він вважається підписаним, і ви можете припинити ліцензію в будь-який час, повідомивши за 30 днів, без штрафів.</p></details>
+    <details><summary>Чи входять підтримка або допомога з налаштуванням?</summary><p>Ні. SMART COMP надається «як є»: встановлює, інтегрує, розміщує й підтримує його ваша команда. Ви отримуєте документацію, документацію API та сценарій приймальних випробувань. Він підходить командам із власними інженерами.</p></details>
+    <details><summary>Чи залишають наші дані нашу інфраструктуру?</summary><p>Ні. SMART COMP працює на ваших системах, і я ніколи не маю доступу ні до них, ні до ваших даних. Без телеметрії, без перевірок ліцензії і без вихідних з’єднань, крім звернень до Datadog з вашими ключами, коли ви вирішите імпортувати з нього дані.</p></details>
+    <details><summary>Чи можемо ми продавати те, що створюємо з його допомогою?</summary><p>Так. Ви можете продавати клієнтам звіти, підготовлені за допомогою SMART COMP, і вбудовувати його у власні продукти через API, якщо ваш продукт має суттєву власну функціональність. Не можна перепродавати чи пропонувати SMART COMP, його API або функції як окремий продукт чи сервіс, а ваші кінцеві клієнти не отримують вебінтерфейсу SMART COMP.</p></details>
+    <details><summary>Хто може отримати ліцензію?</summary><p>Компанії в Україні та інших країнах. Обидва договори двомовні, регулюються правом України й мають однаковий обсяг прав і ціну. Українські компанії підписують стандартний договір, у якому переважну силу має український текст. Компанії поза Україною підписують міжнародний варіант: оплата в доларах США, переважну силу має англійський текст, а спори розглядає МКАС при ТПП України в Києві. Кожен ліцензіат перед підписанням проходить санкційну перевірку та перевірку на відповідність і сам перевіряє своїх кінцевих клієнтів на санкції.</p></details>
+    <details><summary>Хто є ліцензіаром?</summary><p>Володимир Туровець, автор і правовласник, який надає ліцензію на SMART COMP як фізична особа.</p></details>
+    <details><summary>Чи будете ви розробляти функції на наше замовлення?</summary><p>Ні. Доопрацювань на замовлення немає. Оновлення виходять на мій розсуд, а напрями розвитку, якими я ділюся, — це орієнтир, а не зобов’язання.</p></details>
+    <details><summary>Чи є вердикт гарантією?</summary><p>Ні. SMART COMP — засіб підтримки рішень: він дає оцінки із зазначеною невизначеністю та причини кожного вердикту. Рішення ухвалює ваша команда.</p></details>
+  </div>
+</section>
+
+<style>
+.demo .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+.flow{list-style:none;padding:0;margin:22px 0;display:grid;gap:14px}
+.flow li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start}
+.flow .d{width:12px;height:12px;border-radius:50%;background:var(--blue);margin-top:8px}
+:root[data-theme=dark] .flow .d{background:#60a5fa}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .flow .d{background:#60a5fa}}
+.formbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+.formbox iframe{display:block;width:100%;height:2620px;border:0}
+@media(max-width:600px){.formbox iframe{height:2860px}}
+.ph{padding:28px}
+.ph ul{margin:10px 0 18px;padding-left:20px;color:var(--mute)}
+.alt{margin-top:16px;font-size:16px}
+@media(max-width:900px){.demo .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band demo" id="demo">
+  <div class="wrap">
+    <div>
+      <h2>Замовте 30-хвилинне демо</h2>
+      <p>Розкажіть про вашу компанію і про те, як ви плануєте використовувати SMART COMP. Я відповім протягом кількох робочих днів, щоб узгодити час.</p>
+      <ul class="flow">
+        <li><span class="d"></span><span>Ви надсилаєте запит.</span></li>
+        <li><span class="d"></span><span>Я відповідаю, щоб узгодити час.</span></li>
+        <li><span class="d"></span><span>30-хвилинне демо на синтетичних даних з відповідями на ваші запитання.</span></li>
+        <li><span class="d"></span><span>Якщо SMART COMP вам підходить, я надсилаю ліцензійний пакет: договір, документацію, документацію API та сценарій приймальних випробувань.</span></li>
+      </ul>
+      <p class="note">Без зобов’язань. Під час демо ваші дані ніколи не використовуються.</p>
+    </div>
+    <div>
+      <div class="formbox" id="formBox">
+        <div class="ph" id="formPh">
+          <h3>Форма запиту на демо</h3>
+          <p class="note" style="margin:0">Форма англійською. Вона запитує:</p>
+          <ul><li>ваше ім’я, посаду та робочу email-адресу</li><li>назву компанії, вебсайт і країну</li><li>як ви плануєте використовувати SMART COMP: внутрішні рішення, звіти для клієнтів чи інтеграція через API</li><li>як ви дізналися про SMART COMP</li></ul>
+          <a class="btn y" id="formLink" href="https://www.linkedin.com/in/volodymyr-turovets" rel="noopener">Запросити демо</a>
+        </div>
+      </div>
+      <p class="alt" id="altContact">Форма англійською. Зручніше написати? Напишіть мені в <a href="https://www.linkedin.com/in/volodymyr-turovets" rel="noopener">LinkedIn</a>.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#c7d2fe;font-size:15px}
+footer .wrap{display:grid;gap:14px}
+footer .top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer .mark{margin-right:auto;background:#fff;border-radius:8px;padding:8px 12px}footer .mark img{height:28px}
+footer details summary{cursor:pointer;color:#fff;font-weight:600;min-height:44px;display:flex;align-items:center}
+footer details p{max-width:62em;margin:0 0 10px}
+</style>
+<footer class="band" style="padding-block:40px">
+  <div class="wrap">
+    <div class="top">
+      <span class="mark"><img src="/logo.png" alt="SMART COMP" width="962" height="168" loading="lazy"></span>
+      <a href="#how">Як це працює</a><a href="#licensing">Ліцензування</a><a href="#faq">Питання</a><a href="#demo">Замовити демо</a>
+    </div>
+    <p style="margin:0">SMART COMP — засіб підтримки рішень. Його вердикти — це оцінки, які допомагають вашій команді вирішити; вони не є гарантіями.</p>
+    <details id="privacy">
+      <summary>Конфіденційність</summary>
+      <p>Цей сайт не встановлює cookie і не використовує аналітику. Демо-відео відтворюється з YouTube (у режимі підвищеної конфіденційності) лише після натискання кнопки відтворення.</p>
+      <p>Форма запиту на демо — це Google Form. Вона збирає ваше ім’я, посаду, робочу email-адресу, компанію, вебсайт, країну та спосіб, у який ви плануєте використовувати SMART COMP. Я використовую ці дані лише для того, щоб відповісти на ваш запит і з’ясувати, чи можлива ліцензія, зокрема для санкційної перевірки та перевірки на відповідність. Я нікому їх не передаю і не додаю вас до розсилок. Відповіді зберігаються в моєму обліковому записі Google; ви можете будь-коли попросити їх видалити <span id="privContact">через LinkedIn</span>.</p>
+      <p>Володілець персональних даних: Володимир Туровець.</p>
+    </details>
+    <p style="margin:0">© 2026 Володимир Туровець. SMART COMP™ — торговельна марка Володимира Туровця.</p>
+  </div>
+</footer>
+
+<script>
+{
+  // ===== Settings: fill these in before going live (see README) =====
+  const CONFIG = {
+    youtubeId: "qwCUgVaVQno",  // from https://youtu.be/qwCUgVaVQno
+    formId: "1FAIpQLScPKLwT0xNjTOvQPfWy1cLFN0yc36ax_2sWZndByr3GMmVOqw",             // the long id in https://docs.google.com/forms/d/e/<formId>/viewform
+    sourceEntry: "entry.81807210",        // optional: "entry.123456789" of the hidden "Source" question
+    email: ""               // optional: shown as a second contact option
+  };
+  // ==================================================================
+
+  const player = document.getElementById('player');
+  const playBtn = document.getElementById('playBtn');
+  if (!CONFIG.youtubeId) {
+    document.getElementById('videoSub').textContent = 'Відео незабаром';
+    playBtn.disabled = true; playBtn.style.cursor = 'default';
+  }
+  playBtn.addEventListener('click', () => {
+    if (!CONFIG.youtubeId) return;
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(CONFIG.youtubeId) + '?autoplay=1&rel=0&modestbranding=1';
+    f.title = 'Демо-відео SMART COMP';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    player.replaceChildren(f);
+  });
+
+  // Where the visitor came from: ?src=post-12, ?src=featured, etc.
+  let src = '';
+  try { src = (new URLSearchParams(location.search).get('src') || '').slice(0, 60); } catch (e) {}
+  if (!src) src = 'uk';  // visits to the Ukrainian page are marked "uk" in the form's Source answer
+
+  if (CONFIG.formId) {
+    let url = 'https://docs.google.com/forms/d/e/' + encodeURIComponent(CONFIG.formId) + '/viewform?embedded=true';
+    if (CONFIG.sourceEntry && src) url += '&' + encodeURIComponent(CONFIG.sourceEntry) + '=' + encodeURIComponent(src);
+    const f = document.createElement('iframe');
+    f.src = url; f.title = 'Форма запиту на демо'; f.loading = 'lazy';
+    // The frame loads once on open and again after Submit (the thank-you page).
+    // On that second load, shrink the frame and bring the section back into view.
+    let loads = 0;
+    f.addEventListener('load', () => {
+      if (++loads < 2) return;
+      f.style.height = '480px';
+      const calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.getElementById('demo').scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    });
+    document.getElementById('formBox').replaceChildren(f);
+  }
+
+  if (CONFIG.email) {
+    const alt = document.getElementById('altContact');
+    alt.textContent = 'Форма англійською. Зручніше написати? Email: ';
+    const a = document.createElement('a');
+    a.href = 'mailto:' + CONFIG.email; a.textContent = CONFIG.email;
+    alt.append(a, ' або LinkedIn: ');
+    const l = document.createElement('a');
+    l.href = 'https://www.linkedin.com/in/volodymyr-turovets'; l.rel = 'noopener'; l.textContent = 'Володимир Туровець';
+    alt.append(l, '.');
+    document.getElementById('privContact').textContent = 'на ' + CONFIG.email;
+  }
+}
+</script>
+</body>
+</html>

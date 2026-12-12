@@ -8,7 +8,12 @@
 <meta name="description" content="SMART COMP tells you whether a P90, P95 or P99 change between releases is real, how sure you can be, and what to do next. Licensed to companies, runs on your infrastructure. Fixed fee, unlimited use.">
 <!-- Replace https://www.example.com with your domain before going live (see README)s -->
 <link rel="canonical" href="https://smart-comp.app/">
+<link rel="alternate" hreflang="en" href="https://smart-comp.app/">
+<link rel="alternate" hreflang="uk" href="https://smart-comp.app/uk/">
+<link rel="alternate" hreflang="x-default" href="https://smart-comp.app/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:title" content="SMART COMP™ — know whether the change is real">
 <meta property="og:description" content="Decision support for P90/P95/P99 release decisions. Licensed to companies, runs on your infrastructure.">
 <meta property="og:url" content="https://smart-comp.app/">
@@ -45,11 +50,14 @@ header .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)
 @media(max-width:760px){.mark img{height:30px}}@media(max-width:380px){.mark img{height:26px}}
 header nav{display:flex;gap:22px;font-size:15px}header nav a{text-decoration:none;color:#475569}header nav a:hover{color:#1e3a8a}
 header .btn{min-height:42px;padding:0 16px;font-size:15px}
+.lang{display:inline-flex;align-items:center;min-height:42px;padding:0 12px;border:1px solid #cbd5e1;border-radius:10px;font-size:14px;font-weight:700;color:#1e3a8a;text-decoration:none}.lang:hover{border-color:#1e3a8a}
+@media(max-width:440px){header .wrap{gap:10px}.mark img{height:24px}header .btn{padding:0 12px;font-size:14px}.lang{padding:0 9px}}
 @media(max-width:760px){header nav{display:none}}
 </style>
 <header><div class="wrap">
   <a class="mark" href="#top"><img src="/logo.png" alt="SMART COMP" width="962" height="168"></a>
   <nav aria-label="Sections"><a href="#how">How it works</a><a href="#licensing">Licensing</a><a href="#faq">FAQ</a></nav>
+  <a class="lang" href="/uk/" hreflang="uk" lang="uk" title="Українська версія">УКР</a>
   <a class="btn y" href="#demo">Book a demo</a>
 </div></header>
 
@@ -167,6 +175,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 .tag.mon{background:#fef3c7;color:#92400e}.tag.ok{background:#dcfce7;color:#166534}
 .case dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0 0 16px}
 .case dt{color:var(--mute)}.case dd{margin:0;font-weight:600}
+@media(max-width:420px){.case dl{grid-template-columns:minmax(0,1fr);gap:0}.case dd{margin-bottom:8px}}
 .meter{height:12px;border-radius:6px;background:var(--line);overflow:hidden;margin:6px 0 4px}
 .meter i{display:block;height:100%;border-radius:6px}
 .case .next{margin:14px 0 0;font-weight:700}
@@ -240,7 +249,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 .lic{background:linear-gradient(160deg,var(--deep),var(--blue));color:#fff}
 .lic .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);margin-top:28px;align-items:start}
 .price{background:#fff;color:#0f172a;border-radius:16px;padding:28px}
-.amt{font-size:clamp(40px,5vw,56px);font-weight:800;line-height:1;white-space:nowrap}.amt small{display:block;font-size:18px;font-weight:600;color:#475569;margin-top:6px}
+.amt{font-size:clamp(40px,5vw,56px);font-weight:800;line-height:1;white-space:nowrap}.amt small{white-space:normal;display:block;font-size:18px;font-weight:600;color:#475569;margin-top:6px}
 .price ul{padding:0;list-style:none;margin:18px 0 22px;display:grid;gap:8px}
 .price li::before{content:"✓ ";color:var(--green);font-weight:800}
 .price .btn{width:100%}
